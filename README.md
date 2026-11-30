@@ -9,9 +9,9 @@
   Karachi, Pakistan
 </p>
 
-Senior software engineer with 6+ years designing, building, and maintaining applications in C#, .NET Core, ASP.NET Core, and SQL Server. Full-stack work includes React, Angular, and Blazor — digital banking, ERP, K-Electric enterprise apps, and payment gateways. I use AI-assisted development daily to move faster while keeping code quality and engineering standards.
+Senior software engineer with 6+ years designing, building, and maintaining applications in C#, .NET Core, ASP.NET Core, and SQL Server. Full-stack work includes digital banking, ERP, K-Electric enterprise apps, and payment gateways with the technologies like React, Angular, Razor Pages and Blazor. I use AI-assisted development daily to move faster while keeping code quality and engineering standards.
 
-**Portfolio:** [devistic-asim.github.io](https://devistic-asim.github.io/) (in progress)
+<!-- your comment **Portfolio:** [devistic-asim.github.io](https://devistic-asim.github.io/) (in progress) -->
 
 ## Open to part-time roles & custom solutions
 
