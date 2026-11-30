@@ -39,7 +39,7 @@ Open source (MIT), privacy-first, and they run fully in the browser. Contributio
 
 ## Experience
 
-- **Technomites** — Senior .NET Core Developer · Oct 2025 – Present · SaaS ERP, REST APIs, payment gateways
+<!-- - **Technomites** — Senior .NET Core Developer · Oct 2025 – Present · SaaS ERP, REST APIs, payment gateways -->
 - **App in Snap** — Senior Software Engineer · Aug 2024 – Sep 2025 · BankIslami digital banking
 - **Jaffer Business Systems (JBS)** — Senior .NET Developer · Feb 2023 – Jul 2024 · K-Electric enterprise apps
 - **Technomites** — .NET Core Developer · Feb 2021 – Jan 2023 · Fougito ERP
